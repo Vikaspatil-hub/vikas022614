@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <title>ಗ್ರೋಸರಿ ಲಿಸ್ಟ್</title>
+  <!-- PDF library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: "Noto Sans Kannada", Arial, sans-serif;
+      background: #f9f9f9;
+      padding: 20px;
+      line-height: 1.8;
+    }
+    h2 {
+      background: #4CAF50;
+      color: white;
+      padding: 8px;
+      border-radius: 8px;
+    }
+    .category {
+      margin-bottom: 20px;
+      padding: 10px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 8px;
+    }
+    .share {
+      background: #25D366;
+      color: white;
+    }
+    .share:hover {
+      background: #1da851;
+    }
+    .clear {
+      background: #f44336;
+      color: white;
+    }
+    .clear:hover {
+      background: #c62828;
+    }
+    .pdf {
+      background: #3f51b5;
+      color: white;
+    }
+    .pdf:hover {
+      background: #2c387e;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🛒 ನನ್ನ ಗ್ರೋಸರಿ ಲಿಸ್ಟ್</h1>
+<div id="pdf-content" style="display:none;"></div>
+
+  <!-- ಭಾಗ A: ಧಾನ್ಯಗಳು -->
+  <div class="category">
+    <h2>ಭಾಗ A: ಧಾನ್ಯಗಳು</h2>
+    <label><input type="checkbox" value="ಕಡಲೆ ಬೇಳೆ"> ಕಡಲೆ ಬೇಳೆ</label><br>
+    <label><input type="checkbox" value="ಕಡಲೆ ಕಾಳು"> ಕಡಲೆ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಕಡಲೆ"> ಕಡಲೆ</label><br>
+    <label><input type="checkbox" value="ತೊಗರಿ ಬೇಳೆ"> ತೊಗರಿ ಬೇಳೆ</label><br>
+    <label><input type="checkbox" value="ತೊಗರಿ ಕಾಳು"> ತೊಗರಿ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಉದ್ದಿನ ಬೇಳೆ"> ಉದ್ದಿನ ಬೇಳೆ</label><br>
+    <label><input type="checkbox" value="ಉದ್ದಿನ ಕಾಳು"> ಉದ್ದಿನ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಹೆಸರು ಬೇಳೆ"> ಹೆಸರು ಬೇಳೆ</label><br>
+    <label><input type="checkbox" value="ಹೆಸರು ಕಾಳು"> ಹೆಸರು ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಬಟಾಣಿ ಕಾಳು"> ಬಟಾಣಿ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಶೇಂಗಾ ಬೀಜ"> ಶೇಂಗಾ ಬೀಜ</label><br>
+    <label><input type="checkbox" value="ಕೊತಂಬರಿ ಕಾಳು"> ಕೊತಂಬರಿ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಜೀರಿಗೆ"> ಜೀರಿಗೆ</label><br>
+    <label><input type="checkbox" value="ಮೆಂತೆ ಕಾಳು"> ಮೆಂತೆ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಕೂರಶಗಣಿ ಕಾಳು"> ಕೂರಶಗಣಿ ಕಾಳು</label><br>
+    <label><input type="checkbox" value="ಸಾಸಿವೆ"> ಸಾಸಿವೆ</label><br>
+    <label><input type="checkbox" value="ಎಳ್ಳು"> ಎಳ್ಳು</label><br>
+    <label><input type="checkbox" value="ರಾಗಿ"> ರಾಗಿ</label><br>
+    <label><input type="checkbox" value="ಜೋಳ"> ಜೋಳ</label><br>
+    <label><input type="checkbox" value="ಗೋಧಿ"> ಗೋಧಿ</label><br>
+    <label><input type="checkbox" value="ಅಕ್ಕಿ"> ಅಕ್ಕಿ</label><br>
+    <label><input type="checkbox" value="ಒಳ್ಳೆಣ್ಣೆ"> ಒಳ್ಳೆಣ್ಣೆ</label><br>
+    <label><input type="checkbox" value="ಸಕ್ಕರೆ"> ಸಕ್ಕರೆ</label><br>
+    <label><input type="checkbox" value="ಬೆಲ್ಲ"> ಬೆಲ್ಲ</label><br>
+    <label><input type="checkbox" value="ರೇವೆ"> ರೇವೆ</label><br>
+    <label><input type="checkbox" value="ಅವಲಕ್ಕಿ"> ಅವಲಕ್ಕಿ</label><br>
+    <label><input type="checkbox" value="ಮಂಡಕ್ಕಿ"> ಮಂಡಕ್ಕಿ</label><br>
+    <label><input type="checkbox" value="ಕಾಫಿ ಪುಡಿ"> ಕಾಫಿ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ಅರಿಶಿಣ ಪುಡಿ"> ಅರಿಶಿಣ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ಕಾರದ ಪುಡಿ"> ಕಾರದ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ಸಾಂಬಾರ್ ಪುಡಿ"> ಸಾಂಬಾರ್ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ರಸಂ ಪುಡಿ"> ರಸಂ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ಟೀ ಪುಡಿ"> ಟೀ ಪುಡಿ</label><br>
+    <label><input type="checkbox" value="ಮೈ ಸೋಪು"> ಮೈ ಸೋಪು</label><br>
+    <label><input type="checkbox" value="ಬಟ್ಟೆ ಸೋಪು"> ಬಟ್ಟೆ ಸೋಪು</label><br>
+    <label><input type="checkbox" value="ಪಾತ್ರೆ ಬೆಳಗುವ ಸೋಪು"> ಪಾತ್ರೆ ಬೆಳಗುವ ಸೋಪು</label><br>
+    <label><input type="checkbox" value="ಗೋಧಿ ಹಿಟ್ಟು"> ಗೋಧಿ ಹಿಟ್ಟು</label><br>
+    <label><input type="checkbox" value="ಮೈದಾ ಹಿಟ್ಟು"> ಮೈದಾ ಹಿಟ್ಟು</label><br>
+    <label><input type="checkbox" value="ಕಡಲೆ ಹಿಟ್ಟು"> ಕಡಲೆ ಹಿಟ್ಟು</label><br>
+    <label><input type="checkbox" value="ಶಾಂಪೂ"> ಶಾಂಪೂ</label><br>
+    <label><input type="checkbox" value="ಕಲ್ಲು ಉಪ್ಪು"> ಕಲ್ಲು ಉಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಪುಡಿ ಉಪ್ಪು"> ಪುಡಿ ಉಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಕರೂಪುರ"> ಕರೂಪುರ</label><br>
+    <label><input type="checkbox" value="ಊದುಬತ್ತಿ"> ಊದುಬತ್ತಿ</label>
+  </div>
+
+  <!-- ಭಾಗ B: ತರಕಾರಿಗಳು -->
+  <div class="category">
+    <h2>ಭಾಗ B: ತರಕಾರಿಗಳು</h2>
+    <label><input type="checkbox" value="ಬೀನ್ಸ್"> ಬೀನ್ಸ್</label><br>
+    <label><input type="checkbox" value="ಕ್ಯಾರೆಟ್"> ಕ್ಯಾರೆಟ್</label><br>
+    <label><input type="checkbox" value="ಹಸಿ ಮೆಣಸಿನಕಾಯಿ"> ಹಸಿ ಮೆಣಸಿನಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ವಣ ಮೆಣಸಿನಕಾಯಿ"> ವಣ ಮೆಣಸಿನಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಬೀಟ್ರೂಟ್"> ಬೀಟ್ರೂಟ್</label><br>
+    <label><input type="checkbox" value="ಮೂಲಂಗಿ"> ಮೂಲಂಗಿ</label><br>
+    <label><input type="checkbox" value="ನುಗ್ಗೆ ಕಾಯಿ"> ನುಗ್ಗೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಟೊಮೆಟೊ"> ಟೊಮೆಟೊ</label><br>
+    <label><input type="checkbox" value="ಆಲೂಗಡ್ಡೆ"> ಆಲೂಗಡ್ಡೆ</label><br>
+    <label><input type="checkbox" value="ಬೆಂಡೆ ಕಾಯಿ"> ಬೆಂಡೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ತೊಂಡೆ ಕಾಯಿ"> ತೊಂಡೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಮುಳುಗಾಯಿ"> ಮುಳುಗಾಯಿ</label><br>
+    <label><input type="checkbox" value="ನಿಂಬೆ ಹಣ್ಣು"> ನಿಂಬೆ ಹಣ್ಣು</label><br>
+    <label><input type="checkbox" value="ಸೌತೆ ಕಾಯಿ"> ಸೌತೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಗೆಡ್ಡೆ ಕೋಸು"> ಗೆಡ್ಡೆ ಕೋಸು</label><br>
+    <label><input type="checkbox" value="ಹಸಿ ಶುಂಠಿ"> ಹಸಿ ಶುಂಠಿ</label><br>
+    <label><input type="checkbox" value="ಒಣ ಶುಂಠಿ"> ಒಣ ಶುಂಠಿ</label><br>
+    <label><input type="checkbox" value="ಜವಳಿ ಕಾಯಿ"> ಜವಳಿ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಹೀರೆ ಕಾಯಿ"> ಹೀರೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಅವರೆ ಕಾಯಿ"> ಅವರೆ ಕಾಯಿ</label><br>
+    <label><input type="checkbox" value="ಈರುಳ್ಳಿ"> ಈರುಳ್ಳಿ</label><br>
+    <label><input type="checkbox" value="ಬೆಳುಳ್ಳಿ"> ಬೆಳುಳ್ಳಿ</label><br>
+    <label><input type="checkbox" value="ಗೆಣಸು"> ಗೆಣಸು</label>
+  </div>
+
+  <!-- ಭಾಗ C: ಹಣ್ಣುಗಳು -->
+  <div class="category">
+    <h2>ಭಾಗ C: ಹಣ್ಣುಗಳು</h2>
+    <label><input type="checkbox" value="ಬಾಳೆಹಣ್ಣು"> ಬಾಳೆಹಣ್ಣು</label><br>
+    <label><input type="checkbox" value="ಸೇಬು"> ಸೇಬು</label><br>
+    <label><input type="checkbox" value="ಕಿತ್ತಳೆ"> ಕಿತ್ತಳೆ</label><br>
+    <label><input type="checkbox" value="ದ್ರಾಕ್ಷಿ"> ದ್ರಾಕ್ಷಿ</label><br>
+    <label><input type="checkbox" value="ಮಾವು"> ಮಾವು</label>
+  </div>
+
+  <!-- ಭಾಗ D: ಹಾಲು ಮತ್ತು ಬೇಕರಿ -->
+  <div class="category">
+    <h2>ಭಾಗ D: ಹಾಲು ಮತ್ತು ಬೇಕರಿ</h2>
+    <label><input type="checkbox" value="ಹಾಲು"> ಹಾಲು</label><br>
+    <label><input type="checkbox" value="ಮೊಸರು"> ಮೊಸರು</label><br>
+    <label><input type="checkbox" value="ಬೆಣ್ಣೆ"> ಬೆಣ್ಣೆ</label><br>
+    <label><input type="checkbox" value="ಬ್ರೆಡ್"> ಬ್ರೆಡ್</label><br>
+    <label><input type="checkbox" value="ಚೀಸ್"> ಚೀಸ್</label>
+  </div>
+
+  <!-- ಭಾಗ E: ಸೊಪ್ಪು -->
+  <div class="category">
+    <h2>ಭಾಗ E: ಸೊಪ್ಪು</h2>
+    <label><input type="checkbox" value="ಮೆಂತೆ ಸೊಪ್ಪು"> ಮೆಂತೆ ಸೊಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಸಬಸ್ಕೆ ಸೊಪ್ಪು"> ಸಬಸ್ಕೆ ಸೊಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಕೊತಂಬರಿ ಸೊಪ್ಪು"> ಕೊತಂಬರಿ ಸೊಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಅರಿವೇ ಸೊಪ್ಪು"> ಅರಿವೇ ಸೊಪ್ಪು</label><br>
+    <label><input type="checkbox" value="ಪಾಲಕ್ ಸೊಪ್ಪು"> ಪಾಲಕ್ ಸೊಪ್ಪು</label>
+  </div>
+
+  <!-- ಭಾಗ F: ತಿಂಡಿಗಳು ಮತ್ತು ಪಾನೀಯಗಳು -->
+  <div class="category">
+    <h2>ಭಾಗ F: ತಿಂಡಿಗಳು ಮತ್ತು ಪಾನೀಯಗಳು</h2>
+    <label><input type="checkbox" value="ಬಿಸ್ಕತ್ತು"> ಬಿಸ್ಕತ್ತು</label><br>
+    <label><input type="checkbox" value="ಚಿಪ್ಸ್"> ಚಿಪ್ಸ್</label><br>
+    <label><input type="checkbox" value="ಚಹಾ"> ಚಹಾ</label><br>
+    <label><input type="checkbox" value="ಕಾಫಿ"> ಕಾಫಿ</label><br>
+    <label><input type="checkbox" value="ಸಾಫ್ಟ್ ಡ್ರಿಂಕ್ಸ್"> ಸಾಫ್ಟ್ ಡ್ರಿಂಕ್ಸ್</label>
+  </div>
+
+  <button class="share" onclick="shareWhatsApp()">📤 WhatsAppಗೆ ಹಂಚಿ</button>
+  <button class="clear" onclick="clearAll()">❌ ಎಲ್ಲಾ ಅಳಿಸು</button>
+  <button class="pdf" onclick="downloadPDF()">📥 PDFಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ</button>
+
+  <script>
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+
+    // ✅ Load saved state
+    window.onload = function() {
+      checkboxes.forEach((box, index) => {
+        let saved = localStorage.getItem("grocery_" + index);
+        if (saved === "true") {
+          box.checked = true;
+        }
+      });
+    };
+
+    // ✅ Save state
+    checkboxes.forEach((box, index) => {
+      box.addEventListener("change", function() {
+        localStorage.setItem("grocery_" + index, box.checked);
+      });
+    });
+
+    // ✅ WhatsApp share (no number)
+    function shareWhatsApp() {
+      let checkedItems = [];
+      checkboxes.forEach(item => {
+        if (item.checked) checkedItems.push("✅ " + item.value);
+      });
+      if (checkedItems.length === 0) {
+        alert("ದಯವಿಟ್ಟು ಕನಿಷ್ಠ ಒಂದು ವಸ್ತುವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ!");
+        return;
+      }
+
+      let now = new Date();
+      let dateTime = now.toLocaleString("kn-IN");
+      let message = "🛒 ನಮ್ಮ ಮನೆಯ ಗ್ರೋಸರಿ ಲಿಸ್ಟ್\n🕒 " + dateTime + "\n\n" + checkedItems.join("\n");
+
+      let url = "https://wa.me/?text=" + encodeURIComponent(message);
+      window.open(url, "_blank");
+    }
+
+    // ✅ Clear all
+    function clearAll() {
+      checkboxes.forEach((box, index) => {
+        box.checked = false;
+        localStorage.removeItem("grocery_" + index);
+      });
+      alert("ಎಲ್ಲಾ ಅಳಿಸಲಾಗಿದೆ! ✅");
+    }
+
+    // ✅ Download PDF (with Kannada + Date/Time)
+    function downloadPDF() {
+      let checkedItems = [];
+      checkboxes.forEach(item => {
+        if (item.checked) checkedItems.push("✅ " + item.value);
+      });
+      if (checkedItems.length === 0) {
+        alert("ದಯವಿಟ್ಟು ಕನಿಷ್ಠ ಒಂದು ವಸ್ತುವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ!");
+        return;
+      }
+
+      let now = new Date();
+      let dateTime = now.toLocaleString("kn-IN");
+
+      // Fill hidden container
+      let content = document.getElementById("pdf-content");
+      content.innerHTML = "<h2>🛒 ನಮ್ಮ ಮನೆಯ ಗ್ರೋಸರಿ ಲಿಸ್ಟ್</h2>" +
+        "<p>🕒 " + dateTime + "</p><ul>" +
+        checkedItems.map(item => "<li>" + item + "</li>").join("") +
+        "</ul>";
+
+      // Generate PDF
+      html2pdf().from(content).save("grocery-list.pdf");
+    }
+  </script>
+
+</body>
+</html>
